@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: aqua;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.todoApp {
+    margin: 40px 0;
+    line-height: 40px;
+}
+
+.todoApp input,button{
+    padding: 10px;
+    font-size: 14px;
+}
+
+#list {
+    margin: 40px 0;
+    line-height: normal;
+}
+
+#list li{
+  font-size: 30px;
+  line-height: 25px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: white;
+    display: flex;
+}
+
